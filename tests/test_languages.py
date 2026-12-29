@@ -2,7 +2,7 @@
 
     python tests/test_languages.py              Python against MATLAB
     python tests/test_languages.py --browser    also the browser version (needs Microsoft Edge or Google Chrome, and the
-                                                file docs/assets/js/algorithm.js of the project website)
+                                                file js/algorithm.js, also used by the project website)
     python tests/test_languages.py --mutate     proves that the tests notice a wrong scaling rule
 """
 import json, os, shutil, subprocess, sys, tempfile
@@ -66,8 +66,8 @@ document.getElementById('o').textContent=out.join('\\n');</script>"""
 def browser():
     exe = next((p for p in (r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", r"C:\Program Files\Google\Chrome\Application\chrome.exe", shutil.which("google-chrome"), shutil.which("chromium"), shutil.which("microsoft-edge")) if p and os.path.exists(p)), None)
     if not exe: return check("Browser", False, "no browser found")
-    js = next((p for p in (here.parent / "docs/assets/js/algorithm.js", here.parent / "js/algorithm.js") if p.exists()), None)
-    if not js: return print("SKIP Browser: docs/assets/js/algorithm.js is not in this copy of the repository")
+    js = next((p for p in (here.parent / "js/algorithm.js",) if p.exists()), None)
+    if not js: return print("SKIP Browser: js/algorithm.js is not in this copy of the repository")
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as t:
         shutil.copy(js, t); f = lambda a: json.dumps(np.asarray(a).round(4).tolist())
         Path(t, "data.js").write_text(f"const REF={json.dumps(REF)},P={f(I['P'])},D={f(I['D'])},y={json.dumps(I['y'].ravel().astype(int).tolist())},SWAP={str(swap).lower()};", encoding="utf-8"); Path(t, "i.html").write_text(PAGE, encoding="utf-8")
