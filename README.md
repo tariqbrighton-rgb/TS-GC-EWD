@@ -2,7 +2,9 @@
 
 **Trial-Stable Graph-Coherence Empirical Wavelet Decomposition for motor-imagery EEG**
 
-Code and results for the article *Trial-Stable Graph-Coherence Empirical Wavelet Decomposition for Motor-Imagery EEG: Structural Recovery and Preservation of Sensorimotor Beta Lateralisation* (manuscript under review).
+Code and results for the article *Trial-Stable Graph-Coherence Empirical Wavelet Decomposition for Motor-Imagery EEG: Structural Recovery and Preservation of Sensorimotor Beta Lateralisation* (manuscript under review). The first version of the article is available as a [preprint](https://doi.org/10.5281/zenodo.24555865).
+
+**Project website:** https://tariqbrighton-rgb.github.io/tsgcewd/
 
 TS-GC-EWD splits multichannel EEG into a small number of frequency modes. It learns the number of modes and their boundaries from the training trials, without class labels, and then applies the same filters to every channel and every new trial. Because the partition is explicit, one can check what it recovers, which mode a decoder uses, and whether a measured brain response is still present in a mode.
 
@@ -74,6 +76,7 @@ The article was calculated with version 1.0 of the learner. This repository cont
 | `matlab/core` | The learner, the filter bank, CSP, the classifier and shared functions |
 | `matlab/experiments` | One folder per experiment (`exp01` to `exp19`) and per additional analysis (`rev01` to `rev07`) |
 | `python/tsgcewd` | Python version of the learner, filter bank and decoder |
+| `js` | JavaScript version of the learner and of the live decoder, as used on the project website |
 | `python/live_and_networks` | Replay of the live version, neural networks, classifiers, operation count and decisions with whole-number arithmetic. The networks need `torch` and `braindecode` |
 | `python/figures` | Draws the data figures of the article from the CSV files |
 | `python/analysis`, `python/exp19` | Statistics and the analysis of the raw Chinese recordings |

@@ -20,6 +20,8 @@
 
 **Work, storage and whole-number arithmetic.** `python/live_and_networks/operation_count.py` calculates the work and the storage of the live version and counts the operations of the real program. `python/live_and_networks/low_precision.py` repeats the decisions of 94 participants with the main values rounded to 16 to 6 bits. With 16 bits, 13,542 of 13,553 decisions stayed the same. Both are software studies and not part of the article. No chip version exists. See `docs/07_compute_and_precision.md`.
 
+**Repository.** The project website has its own repository (`tsgcewd`). The browser version of the method is in the folder `js`.
+
 **Website.** The live replay (118 people) and the Trust Check (159 recordings) were tested again with version 1.1. Several sentences were corrected, and the video was recorded again.
 
 ## Version 1.0 (26 December 2026)

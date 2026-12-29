@@ -2,6 +2,15 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the article. Its journal reference will be added after publication."
 title: "TS-GC-EWD: trial-stable graph-coherence empirical wavelet decomposition for motor-imagery EEG"
 type: software
+date-released: 2026-12-29
+url: "https://tariqbrighton-rgb.github.io/tsgcewd/"
+abstract: "MATLAB, Python and JavaScript code for TS-GC-EWD, a multichannel EEG decomposition that learns one shared set of frequency bands and records how it chose them, with the results behind the figures of the article."
+keywords:
+  - EEG
+  - brain-computer interface
+  - motor imagery
+  - empirical wavelet decomposition
+  - signal processing
 version: 1.1.0
 license: MIT
 repository-code: "https://github.com/tariqbrighton-rgb/TS-GC-EWD"
@@ -16,6 +25,22 @@ authors:
   - family-names: Chang
     given-names: Wenwen
     affiliation: "Lanzhou Jiaotong University"
+    orcid: "https://orcid.org/0000-0002-4984-2554"
   - family-names: Nawaz
     given-names: Rab
     affiliation: "University of Essex"
+references:
+  - type: article
+    title: "Trial-Stable Graph-Coherence Empirical Wavelet Decomposition for Motor-Imagery EEG: Structural Recovery and Neurophysiological Correspondence"
+    notes: "Preprint of the first version of the article"
+    doi: 10.5281/zenodo.24555865
+    year: 2026
+    authors:
+      - family-names: Sadiq
+        given-names: Muhammad Tariq
+      - family-names: Akbari
+        given-names: Hesam
+      - family-names: Chang
+        given-names: Wenwen
+      - family-names: Nawaz
+        given-names: Rab

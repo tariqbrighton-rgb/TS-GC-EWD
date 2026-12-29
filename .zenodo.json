@@ -1,0 +1,51 @@
+{
+  "title": "TS-GC-EWD: trial-stable graph-coherence empirical wavelet decomposition for motor-imagery EEG",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>MATLAB, Python and JavaScript code for TS-GC-EWD, a multichannel EEG decomposition that learns one shared set of frequency bands from the training trials and records how it chose them. The package contains the learner, the experiments, worked examples on simulated signals, tests that compare the three languages, and the results behind the figures of the article. The EEG recordings are not included; the documentation says where to obtain them.</p><p>Funded by the Royal Society through the International Exchanges 2024 Cost Share Programme (NSFC), award IEC\\NSFC\\242277.</p>",
+  "creators": [
+    {
+      "name": "Sadiq, Muhammad Tariq",
+      "affiliation": "University of Essex",
+      "orcid": "0000-0002-7410-5951"
+    },
+    {
+      "name": "Akbari, Hesam",
+      "affiliation": "University of North Texas"
+    },
+    {
+      "name": "Chang, Wenwen",
+      "affiliation": "Lanzhou Jiaotong University",
+      "orcid": "0000-0002-4984-2554"
+    },
+    {
+      "name": "Nawaz, Rab",
+      "affiliation": "University of Essex"
+    }
+  ],
+  "keywords": [
+    "EEG",
+    "brain-computer interface",
+    "motor imagery",
+    "empirical wavelet decomposition",
+    "signal processing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24555865",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/tariqbrighton-rgb/TS-GC-EWD",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://tariqbrighton-rgb.github.io/tsgcewd/",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}
