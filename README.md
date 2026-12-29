@@ -1,5 +1,7 @@
 # TS-GC-EWD
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25753721.svg)](https://doi.org/10.5281/zenodo.25753721) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 **Trial-Stable Graph-Coherence Empirical Wavelet Decomposition for motor-imagery EEG**
 
 Code and results for the article *Trial-Stable Graph-Coherence Empirical Wavelet Decomposition for Motor-Imagery EEG: Structural Recovery and Preservation of Sensorimotor Beta Lateralisation* (manuscript under review). The first version of the article is available as a [preprint](https://doi.org/10.5281/zenodo.24555865).
@@ -106,6 +108,10 @@ Funded by The Royal Society (UK) through the International Exchanges 2024 Cost S
 
 ## Citation and licence
 
-Please cite the article; see [`CITATION.cff`](CITATION.cff). The code, documentation and result files are released under the [MIT licence](LICENSE). The EEG recordings are not part of this repository and stay under the terms of their owners. Material of other authors that is marked as such keeps its own licence.
+Please cite the article; see [`CITATION.cff`](CITATION.cff). To cite the code itself:
+
+> Sadiq M T, Akbari H, Chang W and Nawaz R 2026 *TS-GC-EWD: trial-stable graph-coherence empirical wavelet decomposition for motor-imagery EEG*, version 1.1.0. Zenodo. https://doi.org/10.5281/zenodo.25753721
+
+The code, documentation and result files are released under the [MIT licence](LICENSE). The EEG recordings are not part of this repository and stay under the terms of their owners. Material of other authors that is marked as such keeps its own licence.
 
 AI tools (Claude, Anthropic; ChatGPT, OpenAI) helped to write and check some analysis scripts, the Python version and this documentation, as stated in the article.
