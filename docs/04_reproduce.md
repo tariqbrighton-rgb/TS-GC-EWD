@@ -65,7 +65,7 @@ The article was calculated with version 1.0. `matlab/core/estimateKandPeaks_CSPM
 python tests/test_languages.py --browser
 ```
 
-Without the website files, leave out `--browser`. In MATLAB, `tests/test_input_checks.m` tests the input checks.
+The option `--browser` needs Chrome or Edge; leave it out to compare Python only. In MATLAB, `tests/test_input_checks.m` tests the input checks.
 
 This compares Python and the browser version with stored MATLAB results for 12 peak patterns and one two-class recording. `tests/make_reference.m` calculates the MATLAB results again.
 
