@@ -1,0 +1,721 @@
+Case,TrueK,Rule,Seed,K,Fallback,Candidates,Found,ExactK
+"No rhythm, noise only",0,old,0,4,0,26,,False
+"No rhythm, noise only",0,min,0,5,0,26,,False
+"No rhythm, noise only",0,both,0,5,0,26,,False
+"No rhythm, noise only",0,old,1,2,0,28,,False
+"No rhythm, noise only",0,min,1,2,0,28,,False
+"No rhythm, noise only",0,both,1,2,0,28,,False
+"No rhythm, noise only",0,old,2,4,0,23,,False
+"No rhythm, noise only",0,min,2,6,0,23,,False
+"No rhythm, noise only",0,both,2,6,0,23,,False
+"No rhythm, noise only",0,old,3,5,0,22,,False
+"No rhythm, noise only",0,min,3,7,0,22,,False
+"No rhythm, noise only",0,both,3,7,0,22,,False
+"No rhythm, noise only",0,old,4,6,0,23,,False
+"No rhythm, noise only",0,min,4,7,0,23,,False
+"No rhythm, noise only",0,both,4,8,0,23,,False
+"No rhythm, noise only",0,old,5,8,0,24,,False
+"No rhythm, noise only",0,min,5,9,0,24,,False
+"No rhythm, noise only",0,both,5,9,0,24,,False
+"No rhythm, noise only",0,old,6,10,0,27,,False
+"No rhythm, noise only",0,min,6,10,0,27,,False
+"No rhythm, noise only",0,both,6,10,0,27,,False
+"No rhythm, noise only",0,old,7,3,0,24,,False
+"No rhythm, noise only",0,min,7,3,0,24,,False
+"No rhythm, noise only",0,both,7,3,0,24,,False
+"No rhythm, noise only",0,old,8,4,0,26,,False
+"No rhythm, noise only",0,min,8,5,0,26,,False
+"No rhythm, noise only",0,both,8,6,0,26,,False
+"No rhythm, noise only",0,old,9,5,0,24,,False
+"No rhythm, noise only",0,min,9,5,0,24,,False
+"No rhythm, noise only",0,both,9,5,0,24,,False
+"No rhythm, noise only",0,old,10,6,0,20,,False
+"No rhythm, noise only",0,min,10,10,0,20,,False
+"No rhythm, noise only",0,both,10,10,0,20,,False
+"No rhythm, noise only",0,old,11,6,0,23,,False
+"No rhythm, noise only",0,min,11,6,0,23,,False
+"No rhythm, noise only",0,both,11,6,0,23,,False
+"No rhythm, noise only",0,old,12,6,0,24,,False
+"No rhythm, noise only",0,min,12,6,0,24,,False
+"No rhythm, noise only",0,both,12,6,0,24,,False
+"No rhythm, noise only",0,old,13,7,0,23,,False
+"No rhythm, noise only",0,min,13,7,0,23,,False
+"No rhythm, noise only",0,both,13,7,0,23,,False
+"No rhythm, noise only",0,old,14,4,0,25,,False
+"No rhythm, noise only",0,min,14,5,0,25,,False
+"No rhythm, noise only",0,both,14,6,0,25,,False
+"No rhythm, noise only",0,old,15,5,0,24,,False
+"No rhythm, noise only",0,min,15,5,0,24,,False
+"No rhythm, noise only",0,both,15,5,0,24,,False
+"No rhythm, noise only",0,old,16,4,0,19,,False
+"No rhythm, noise only",0,min,16,8,0,19,,False
+"No rhythm, noise only",0,both,16,7,0,19,,False
+"No rhythm, noise only",0,old,17,4,0,24,,False
+"No rhythm, noise only",0,min,17,5,0,24,,False
+"No rhythm, noise only",0,both,17,5,0,24,,False
+"No rhythm, noise only",0,old,18,8,0,26,,False
+"No rhythm, noise only",0,min,18,9,0,26,,False
+"No rhythm, noise only",0,both,18,9,0,26,,False
+"No rhythm, noise only",0,old,19,6,0,23,,False
+"No rhythm, noise only",0,min,19,6,0,23,,False
+"No rhythm, noise only",0,both,19,6,0,23,,False
+"One, 10 Hz",1,old,0,2,1,2,1.0,False
+"One, 10 Hz",1,min,0,2,1,2,1.0,False
+"One, 10 Hz",1,both,0,2,1,2,1.0,False
+"One, 10 Hz",1,old,1,2,1,1,1.0,False
+"One, 10 Hz",1,min,1,2,1,1,1.0,False
+"One, 10 Hz",1,both,1,2,1,1,1.0,False
+"One, 10 Hz",1,old,2,2,1,2,1.0,False
+"One, 10 Hz",1,min,2,2,1,2,1.0,False
+"One, 10 Hz",1,both,2,2,1,2,1.0,False
+"One, 10 Hz",1,old,3,2,1,2,1.0,False
+"One, 10 Hz",1,min,3,2,1,2,1.0,False
+"One, 10 Hz",1,both,3,2,1,2,1.0,False
+"One, 10 Hz",1,old,4,2,1,2,1.0,False
+"One, 10 Hz",1,min,4,2,1,2,1.0,False
+"One, 10 Hz",1,both,4,2,1,2,1.0,False
+"One, 10 Hz",1,old,5,2,1,1,1.0,False
+"One, 10 Hz",1,min,5,2,1,1,1.0,False
+"One, 10 Hz",1,both,5,2,1,1,1.0,False
+"One, 10 Hz",1,old,6,2,1,1,1.0,False
+"One, 10 Hz",1,min,6,2,1,1,1.0,False
+"One, 10 Hz",1,both,6,2,1,1,1.0,False
+"One, 10 Hz",1,old,7,2,1,1,1.0,False
+"One, 10 Hz",1,min,7,2,1,1,1.0,False
+"One, 10 Hz",1,both,7,2,1,1,1.0,False
+"One, 10 Hz",1,old,8,2,1,2,1.0,False
+"One, 10 Hz",1,min,8,2,1,2,1.0,False
+"One, 10 Hz",1,both,8,2,1,2,1.0,False
+"One, 10 Hz",1,old,9,2,1,1,1.0,False
+"One, 10 Hz",1,min,9,2,1,1,1.0,False
+"One, 10 Hz",1,both,9,2,1,1,1.0,False
+"One, 10 Hz",1,old,10,2,1,1,1.0,False
+"One, 10 Hz",1,min,10,2,1,1,1.0,False
+"One, 10 Hz",1,both,10,2,1,1,1.0,False
+"One, 10 Hz",1,old,11,2,1,1,1.0,False
+"One, 10 Hz",1,min,11,2,1,1,1.0,False
+"One, 10 Hz",1,both,11,2,1,1,1.0,False
+"One, 10 Hz",1,old,12,2,1,1,1.0,False
+"One, 10 Hz",1,min,12,2,1,1,1.0,False
+"One, 10 Hz",1,both,12,2,1,1,1.0,False
+"One, 10 Hz",1,old,13,2,1,1,1.0,False
+"One, 10 Hz",1,min,13,2,1,1,1.0,False
+"One, 10 Hz",1,both,13,2,1,1,1.0,False
+"One, 10 Hz",1,old,14,2,1,1,1.0,False
+"One, 10 Hz",1,min,14,2,1,1,1.0,False
+"One, 10 Hz",1,both,14,2,1,1,1.0,False
+"One, 10 Hz",1,old,15,2,1,2,1.0,False
+"One, 10 Hz",1,min,15,2,1,2,1.0,False
+"One, 10 Hz",1,both,15,2,1,2,1.0,False
+"One, 10 Hz",1,old,16,2,1,2,1.0,False
+"One, 10 Hz",1,min,16,2,1,2,1.0,False
+"One, 10 Hz",1,both,16,2,1,2,1.0,False
+"One, 10 Hz",1,old,17,2,1,1,1.0,False
+"One, 10 Hz",1,min,17,2,1,1,1.0,False
+"One, 10 Hz",1,both,17,2,1,1,1.0,False
+"One, 10 Hz",1,old,18,2,1,2,1.0,False
+"One, 10 Hz",1,min,18,2,1,2,1.0,False
+"One, 10 Hz",1,both,18,2,1,2,1.0,False
+"One, 10 Hz",1,old,19,2,1,1,1.0,False
+"One, 10 Hz",1,min,19,2,1,1,1.0,False
+"One, 10 Hz",1,both,19,2,1,1,1.0,False
+"Two equal, 10 and 22 Hz",2,old,0,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,min,0,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,both,0,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,old,1,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,min,1,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,both,1,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,old,2,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,min,2,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,both,2,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,old,3,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,min,3,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,both,3,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,old,4,2,0,5,1.0,True
+"Two equal, 10 and 22 Hz",2,min,4,2,0,5,1.0,True
+"Two equal, 10 and 22 Hz",2,both,4,2,0,5,1.0,True
+"Two equal, 10 and 22 Hz",2,old,5,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,min,5,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,both,5,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,old,6,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,min,6,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,both,6,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,old,7,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,min,7,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,both,7,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,old,8,2,1,2,1.0,True
+"Two equal, 10 and 22 Hz",2,min,8,2,0,2,1.0,True
+"Two equal, 10 and 22 Hz",2,both,8,2,0,2,1.0,True
+"Two equal, 10 and 22 Hz",2,old,9,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,min,9,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,both,9,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,old,10,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,min,10,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,both,10,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,old,11,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,min,11,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,both,11,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,old,12,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,min,12,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,both,12,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,old,13,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,min,13,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,both,13,2,0,4,1.0,True
+"Two equal, 10 and 22 Hz",2,old,14,2,1,2,1.0,True
+"Two equal, 10 and 22 Hz",2,min,14,2,0,2,1.0,True
+"Two equal, 10 and 22 Hz",2,both,14,2,0,2,1.0,True
+"Two equal, 10 and 22 Hz",2,old,15,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,min,15,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,both,15,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,old,16,2,1,2,1.0,True
+"Two equal, 10 and 22 Hz",2,min,16,2,0,2,1.0,True
+"Two equal, 10 and 22 Hz",2,both,16,2,0,2,1.0,True
+"Two equal, 10 and 22 Hz",2,old,17,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,min,17,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,both,17,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,old,18,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,min,18,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,both,18,2,0,3,1.0,True
+"Two equal, 10 and 22 Hz",2,old,19,2,1,2,1.0,True
+"Two equal, 10 and 22 Hz",2,min,19,2,0,2,1.0,True
+"Two equal, 10 and 22 Hz",2,both,19,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,0,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,0,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,0,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,1,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,1,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,1,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,2,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,2,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,2,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,3,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,3,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,3,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,4,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,4,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,4,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,5,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,5,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,5,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,6,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,6,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,6,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,7,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,7,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,7,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,8,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,8,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,8,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,9,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,9,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,9,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,10,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,10,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,10,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,11,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,11,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,11,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,12,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,12,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,12,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,13,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,13,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,13,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,14,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,14,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,14,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,15,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,15,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,15,2,0,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,16,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,16,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,16,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,17,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,17,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,17,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,18,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,18,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,18,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,old,19,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,min,19,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.5)",2,both,19,2,0,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,0,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,0,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,0,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,1,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,1,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,1,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,2,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,2,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,2,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,3,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,3,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,3,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,4,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,4,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,4,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,5,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,5,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,5,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,6,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,6,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,6,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,7,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,7,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,7,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,8,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,8,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,8,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,9,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,9,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,9,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,10,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,10,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,10,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,11,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,11,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,11,2,1,3,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,12,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,12,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,12,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,13,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,13,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,13,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,14,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,14,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,14,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,15,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,15,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,15,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,16,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,16,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,16,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,17,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,17,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,17,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,18,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,18,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,18,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,old,19,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,min,19,2,1,2,1.0,True
+"Two unequal, 10 and 22 Hz (1 : 0.2)",2,both,19,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,0,2,0,3,1.0,True
+"Two close, 10 and 13 Hz",2,min,0,2,0,3,1.0,True
+"Two close, 10 and 13 Hz",2,both,0,2,0,3,1.0,True
+"Two close, 10 and 13 Hz",2,old,1,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,1,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,1,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,2,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,2,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,2,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,3,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,3,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,3,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,4,2,0,3,1.0,True
+"Two close, 10 and 13 Hz",2,min,4,2,0,3,1.0,True
+"Two close, 10 and 13 Hz",2,both,4,2,0,3,1.0,True
+"Two close, 10 and 13 Hz",2,old,5,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,5,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,5,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,6,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,6,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,6,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,7,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,7,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,7,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,8,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,8,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,8,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,9,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,9,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,9,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,10,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,10,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,10,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,11,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,11,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,11,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,12,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,12,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,12,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,13,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,13,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,13,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,14,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,14,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,14,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,15,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,15,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,15,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,16,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,16,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,16,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,17,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,17,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,17,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,18,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,18,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,18,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,old,19,2,1,2,1.0,True
+"Two close, 10 and 13 Hz",2,min,19,2,0,2,1.0,True
+"Two close, 10 and 13 Hz",2,both,19,2,0,2,1.0,True
+"Three, 8, 18, 30 Hz",3,old,0,2,0,3,0.6666666666666666,False
+"Three, 8, 18, 30 Hz",3,min,0,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,both,0,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,old,1,2,0,3,0.6666666666666666,False
+"Three, 8, 18, 30 Hz",3,min,1,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,both,1,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,old,2,2,0,3,0.6666666666666666,False
+"Three, 8, 18, 30 Hz",3,min,2,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,both,2,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,old,3,2,0,3,0.6666666666666666,False
+"Three, 8, 18, 30 Hz",3,min,3,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,both,3,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,old,4,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,4,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,4,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,5,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,5,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,5,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,6,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,min,6,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,both,6,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,old,7,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,min,7,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,both,7,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,old,8,2,1,3,0.6666666666666666,False
+"Three, 8, 18, 30 Hz",3,min,8,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,both,8,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,old,9,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,9,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,9,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,10,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,10,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,10,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,11,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,11,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,11,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,12,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,12,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,12,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,13,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,13,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,13,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,14,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,14,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,14,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,15,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,15,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,15,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,16,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,min,16,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,both,16,3,0,5,1.0,True
+"Three, 8, 18, 30 Hz",3,old,17,2,0,3,0.6666666666666666,False
+"Three, 8, 18, 30 Hz",3,min,17,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,both,17,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,old,18,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,min,18,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,both,18,3,0,4,1.0,True
+"Three, 8, 18, 30 Hz",3,old,19,2,0,3,0.6666666666666666,False
+"Three, 8, 18, 30 Hz",3,min,19,3,0,3,1.0,True
+"Three, 8, 18, 30 Hz",3,both,19,3,0,3,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,0,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,0,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,0,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,1,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,1,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,1,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,2,3,0,4,0.75,False
+"Four, 7, 13, 23, 33 Hz",4,min,2,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,2,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,3,3,0,4,0.75,False
+"Four, 7, 13, 23, 33 Hz",4,min,3,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,3,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,4,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,min,4,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,4,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,5,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,5,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,5,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,6,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,6,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,6,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,7,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,min,7,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,7,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,8,3,0,4,0.75,False
+"Four, 7, 13, 23, 33 Hz",4,min,8,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,8,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,9,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,9,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,9,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,10,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,10,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,10,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,11,3,0,4,0.75,False
+"Four, 7, 13, 23, 33 Hz",4,min,11,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,11,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,12,3,0,4,0.75,False
+"Four, 7, 13, 23, 33 Hz",4,min,12,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,12,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,13,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,13,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,13,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,14,3,0,4,0.75,False
+"Four, 7, 13, 23, 33 Hz",4,min,14,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,14,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,15,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,15,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,15,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,16,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,16,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,16,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,17,2,0,4,0.5,False
+"Four, 7, 13, 23, 33 Hz",4,min,17,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,17,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,18,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,min,18,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,18,4,0,5,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,old,19,3,0,4,0.75,False
+"Four, 7, 13, 23, 33 Hz",4,min,19,4,0,4,1.0,True
+"Four, 7, 13, 23, 33 Hz",4,both,19,4,0,4,1.0,True
+"Two, SNR 0 dB",2,old,0,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,0,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,0,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,1,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,1,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,1,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,2,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,2,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,2,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,3,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,3,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,3,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,4,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,4,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,4,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,5,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,5,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,5,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,6,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,6,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,6,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,7,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,7,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,7,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,8,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,8,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,8,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,9,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,9,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,9,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,10,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,10,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,10,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,11,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,11,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,11,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,12,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,12,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,12,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,13,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,13,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,13,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,14,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,14,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,14,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,15,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,15,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,15,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,16,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,16,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,16,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,17,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,17,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,17,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,18,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,18,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,18,2,0,2,1.0,True
+"Two, SNR 0 dB",2,old,19,2,1,2,1.0,True
+"Two, SNR 0 dB",2,min,19,2,0,2,1.0,True
+"Two, SNR 0 dB",2,both,19,2,0,2,1.0,True
+"Two, SNR -5 dB",2,old,0,2,0,4,1.0,True
+"Two, SNR -5 dB",2,min,0,2,0,4,1.0,True
+"Two, SNR -5 dB",2,both,0,2,0,4,1.0,True
+"Two, SNR -5 dB",2,old,1,2,0,3,1.0,True
+"Two, SNR -5 dB",2,min,1,2,0,3,1.0,True
+"Two, SNR -5 dB",2,both,1,2,0,3,1.0,True
+"Two, SNR -5 dB",2,old,2,2,0,4,1.0,True
+"Two, SNR -5 dB",2,min,2,2,0,4,1.0,True
+"Two, SNR -5 dB",2,both,2,2,0,4,1.0,True
+"Two, SNR -5 dB",2,old,3,2,1,2,1.0,True
+"Two, SNR -5 dB",2,min,3,2,0,2,1.0,True
+"Two, SNR -5 dB",2,both,3,2,0,2,1.0,True
+"Two, SNR -5 dB",2,old,4,2,1,2,1.0,True
+"Two, SNR -5 dB",2,min,4,2,0,2,1.0,True
+"Two, SNR -5 dB",2,both,4,2,0,2,1.0,True
+"Two, SNR -5 dB",2,old,5,2,0,3,1.0,True
+"Two, SNR -5 dB",2,min,5,2,0,3,1.0,True
+"Two, SNR -5 dB",2,both,5,2,0,3,1.0,True
+"Two, SNR -5 dB",2,old,6,2,0,3,1.0,True
+"Two, SNR -5 dB",2,min,6,2,0,3,1.0,True
+"Two, SNR -5 dB",2,both,6,2,0,3,1.0,True
+"Two, SNR -5 dB",2,old,7,2,1,2,1.0,True
+"Two, SNR -5 dB",2,min,7,2,0,2,1.0,True
+"Two, SNR -5 dB",2,both,7,2,0,2,1.0,True
+"Two, SNR -5 dB",2,old,8,2,1,2,1.0,True
+"Two, SNR -5 dB",2,min,8,2,0,2,1.0,True
+"Two, SNR -5 dB",2,both,8,2,0,2,1.0,True
+"Two, SNR -5 dB",2,old,9,2,0,4,1.0,True
+"Two, SNR -5 dB",2,min,9,2,0,4,1.0,True
+"Two, SNR -5 dB",2,both,9,2,0,4,1.0,True
+"Two, SNR -5 dB",2,old,10,2,0,4,1.0,True
+"Two, SNR -5 dB",2,min,10,2,0,4,1.0,True
+"Two, SNR -5 dB",2,both,10,2,0,4,1.0,True
+"Two, SNR -5 dB",2,old,11,2,0,3,1.0,True
+"Two, SNR -5 dB",2,min,11,2,0,3,1.0,True
+"Two, SNR -5 dB",2,both,11,2,0,3,1.0,True
+"Two, SNR -5 dB",2,old,12,2,0,4,1.0,True
+"Two, SNR -5 dB",2,min,12,2,0,4,1.0,True
+"Two, SNR -5 dB",2,both,12,2,0,4,1.0,True
+"Two, SNR -5 dB",2,old,13,2,0,3,1.0,True
+"Two, SNR -5 dB",2,min,13,2,0,3,1.0,True
+"Two, SNR -5 dB",2,both,13,2,0,3,1.0,True
+"Two, SNR -5 dB",2,old,14,2,0,4,1.0,True
+"Two, SNR -5 dB",2,min,14,2,0,4,1.0,True
+"Two, SNR -5 dB",2,both,14,2,0,4,1.0,True
+"Two, SNR -5 dB",2,old,15,2,0,5,1.0,True
+"Two, SNR -5 dB",2,min,15,2,0,5,1.0,True
+"Two, SNR -5 dB",2,both,15,2,0,5,1.0,True
+"Two, SNR -5 dB",2,old,16,2,0,5,1.0,True
+"Two, SNR -5 dB",2,min,16,2,0,5,1.0,True
+"Two, SNR -5 dB",2,both,16,2,0,5,1.0,True
+"Two, SNR -5 dB",2,old,17,2,1,2,1.0,True
+"Two, SNR -5 dB",2,min,17,2,0,2,1.0,True
+"Two, SNR -5 dB",2,both,17,2,0,2,1.0,True
+"Two, SNR -5 dB",2,old,18,2,0,3,1.0,True
+"Two, SNR -5 dB",2,min,18,2,0,3,1.0,True
+"Two, SNR -5 dB",2,both,18,2,0,3,1.0,True
+"Two, SNR -5 dB",2,old,19,2,0,4,1.0,True
+"Two, SNR -5 dB",2,min,19,2,0,4,1.0,True
+"Two, SNR -5 dB",2,both,19,2,0,4,1.0,True
+"Two, SNR 30 dB",2,old,0,2,0,25,1.0,True
+"Two, SNR 30 dB",2,min,0,2,0,25,1.0,True
+"Two, SNR 30 dB",2,both,0,2,0,25,1.0,True
+"Two, SNR 30 dB",2,old,1,2,0,21,1.0,True
+"Two, SNR 30 dB",2,min,1,2,0,21,1.0,True
+"Two, SNR 30 dB",2,both,1,2,0,21,1.0,True
+"Two, SNR 30 dB",2,old,2,2,0,21,1.0,True
+"Two, SNR 30 dB",2,min,2,2,0,21,1.0,True
+"Two, SNR 30 dB",2,both,2,2,0,21,1.0,True
+"Two, SNR 30 dB",2,old,3,2,0,21,1.0,True
+"Two, SNR 30 dB",2,min,3,2,0,21,1.0,True
+"Two, SNR 30 dB",2,both,3,2,0,21,1.0,True
+"Two, SNR 30 dB",2,old,4,2,0,23,1.0,True
+"Two, SNR 30 dB",2,min,4,2,0,23,1.0,True
+"Two, SNR 30 dB",2,both,4,2,0,23,1.0,True
+"Two, SNR 30 dB",2,old,5,2,0,26,1.0,True
+"Two, SNR 30 dB",2,min,5,2,0,26,1.0,True
+"Two, SNR 30 dB",2,both,5,2,0,26,1.0,True
+"Two, SNR 30 dB",2,old,6,2,0,23,1.0,True
+"Two, SNR 30 dB",2,min,6,2,0,23,1.0,True
+"Two, SNR 30 dB",2,both,6,2,0,23,1.0,True
+"Two, SNR 30 dB",2,old,7,2,0,22,1.0,True
+"Two, SNR 30 dB",2,min,7,2,0,22,1.0,True
+"Two, SNR 30 dB",2,both,7,2,0,22,1.0,True
+"Two, SNR 30 dB",2,old,8,2,0,22,1.0,True
+"Two, SNR 30 dB",2,min,8,2,0,22,1.0,True
+"Two, SNR 30 dB",2,both,8,2,0,22,1.0,True
+"Two, SNR 30 dB",2,old,9,2,0,20,1.0,True
+"Two, SNR 30 dB",2,min,9,2,0,20,1.0,True
+"Two, SNR 30 dB",2,both,9,2,0,20,1.0,True
+"Two, SNR 30 dB",2,old,10,2,0,23,1.0,True
+"Two, SNR 30 dB",2,min,10,2,0,23,1.0,True
+"Two, SNR 30 dB",2,both,10,2,0,23,1.0,True
+"Two, SNR 30 dB",2,old,11,2,0,31,1.0,True
+"Two, SNR 30 dB",2,min,11,2,0,31,1.0,True
+"Two, SNR 30 dB",2,both,11,2,0,31,1.0,True
+"Two, SNR 30 dB",2,old,12,2,0,29,1.0,True
+"Two, SNR 30 dB",2,min,12,2,0,29,1.0,True
+"Two, SNR 30 dB",2,both,12,2,0,29,1.0,True
+"Two, SNR 30 dB",2,old,13,2,0,17,1.0,True
+"Two, SNR 30 dB",2,min,13,2,0,17,1.0,True
+"Two, SNR 30 dB",2,both,13,2,0,17,1.0,True
+"Two, SNR 30 dB",2,old,14,2,0,21,1.0,True
+"Two, SNR 30 dB",2,min,14,2,0,21,1.0,True
+"Two, SNR 30 dB",2,both,14,2,0,21,1.0,True
+"Two, SNR 30 dB",2,old,15,2,0,25,1.0,True
+"Two, SNR 30 dB",2,min,15,2,0,25,1.0,True
+"Two, SNR 30 dB",2,both,15,2,0,25,1.0,True
+"Two, SNR 30 dB",2,old,16,2,0,20,1.0,True
+"Two, SNR 30 dB",2,min,16,2,0,20,1.0,True
+"Two, SNR 30 dB",2,both,16,2,0,20,1.0,True
+"Two, SNR 30 dB",2,old,17,2,0,21,1.0,True
+"Two, SNR 30 dB",2,min,17,2,0,21,1.0,True
+"Two, SNR 30 dB",2,both,17,2,0,21,1.0,True
+"Two, SNR 30 dB",2,old,18,2,0,22,1.0,True
+"Two, SNR 30 dB",2,min,18,2,0,22,1.0,True
+"Two, SNR 30 dB",2,both,18,2,0,22,1.0,True
+"Two, SNR 30 dB",2,old,19,2,0,28,1.0,True
+"Two, SNR 30 dB",2,min,19,2,0,28,1.0,True
+"Two, SNR 30 dB",2,both,19,2,0,28,1.0,True
+Two and a narrow 24 Hz artefact (x3),2,old,0,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,0,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,0,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,1,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,1,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,1,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,2,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,2,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,2,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,3,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,3,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,3,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,4,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,4,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,4,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,5,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,5,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,5,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,6,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,6,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,6,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,7,2,1,5,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,7,2,1,5,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,7,2,1,5,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,8,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,8,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,8,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,9,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,9,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,9,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,10,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,10,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,10,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,11,2,1,9,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,11,2,1,9,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,11,2,1,9,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,12,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,12,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,12,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,13,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,13,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,13,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,14,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,14,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,14,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,15,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,15,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,15,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,16,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,16,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,16,2,1,8,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,17,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,17,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,17,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,18,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,18,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,18,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,old,19,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,min,19,2,1,7,0.5,True
+Two and a narrow 24 Hz artefact (x3),2,both,19,2,1,7,0.5,True

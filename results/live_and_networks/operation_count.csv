@@ -1,0 +1,79 @@
+Design,Modes,Quantity,Part,Value
+program,2,multiplications per second,band-pass filter,7000
+program,2,multiplications per second,mode filters,141400
+program,2,multiplications per second,sensor weights,168000
+program,2,multiplications per second,squares for the variance,24000
+program,2,multiplications per second,decoder weights,80
+program,2,multiplications per second,TOTAL,340480
+program,2,divisions per second,TOTAL,320
+program,2,logarithms per second,TOTAL,80
+program,2,stored numbers,start value of each sensor,7
+program,2,stored numbers,"band-pass filter, values",12
+program,2,stored numbers,"band-pass filter, states",28
+program,2,stored numbers,input of the mode filters,700
+program,2,stored numbers,"mode filters, values",202
+program,2,stored numbers,sensor weights,56
+program,2,stored numbers,"mean, spread and weight of each feature",24
+program,2,stored numbers,decoder constant,1
+program,2,stored numbers,"filtered signals, whole window",4200
+program,2,stored numbers,TOTAL,5230
+program,2,bytes with 16 bits per number,TOTAL,10460
+program,9,multiplications per second,band-pass filter,7000
+program,9,multiplications per second,mode filters,636300
+program,9,multiplications per second,sensor weights,756000
+program,9,multiplications per second,squares for the variance,108000
+program,9,multiplications per second,decoder weights,360
+program,9,multiplications per second,TOTAL,1507660
+program,9,divisions per second,TOTAL,1440
+program,9,logarithms per second,TOTAL,360
+program,9,stored numbers,start value of each sensor,7
+program,9,stored numbers,"band-pass filter, values",12
+program,9,stored numbers,"band-pass filter, states",28
+program,9,stored numbers,input of the mode filters,700
+program,9,stored numbers,"mode filters, values",909
+program,9,stored numbers,sensor weights,252
+program,9,stored numbers,"mean, spread and weight of each feature",108
+program,9,stored numbers,decoder constant,1
+program,9,stored numbers,"filtered signals, whole window",18900
+program,9,stored numbers,TOTAL,20917
+program,9,bytes with 16 bits per number,TOTAL,41834
+streaming,2,multiplications per second,band-pass filter,7000
+streaming,2,multiplications per second,mode filters,141400
+streaming,2,multiplications per second,sensor weights,5600
+streaming,2,multiplications per second,squares for the variance,1680
+streaming,2,multiplications per second,decoder weights,80
+streaming,2,multiplications per second,TOTAL,155760
+streaming,2,divisions per second,TOTAL,320
+streaming,2,logarithms per second,TOTAL,80
+streaming,2,stored numbers,start value of each sensor,7
+streaming,2,stored numbers,"band-pass filter, values",12
+streaming,2,stored numbers,"band-pass filter, states",28
+streaming,2,stored numbers,input of the mode filters,700
+streaming,2,stored numbers,"mode filters, values",202
+streaming,2,stored numbers,sensor weights,56
+streaming,2,stored numbers,"mean, spread and weight of each feature",24
+streaming,2,stored numbers,decoder constant,1
+streaming,2,stored numbers,"weighted signals, whole window",2400
+streaming,2,stored numbers,running sums,16
+streaming,2,stored numbers,TOTAL,3446
+streaming,2,bytes with 16 bits per number,TOTAL,6892
+streaming,9,multiplications per second,band-pass filter,7000
+streaming,9,multiplications per second,mode filters,636300
+streaming,9,multiplications per second,sensor weights,25200
+streaming,9,multiplications per second,squares for the variance,7560
+streaming,9,multiplications per second,decoder weights,360
+streaming,9,multiplications per second,TOTAL,676420
+streaming,9,divisions per second,TOTAL,1440
+streaming,9,logarithms per second,TOTAL,360
+streaming,9,stored numbers,start value of each sensor,7
+streaming,9,stored numbers,"band-pass filter, values",12
+streaming,9,stored numbers,"band-pass filter, states",28
+streaming,9,stored numbers,input of the mode filters,700
+streaming,9,stored numbers,"mode filters, values",909
+streaming,9,stored numbers,sensor weights,252
+streaming,9,stored numbers,"mean, spread and weight of each feature",108
+streaming,9,stored numbers,decoder constant,1
+streaming,9,stored numbers,"weighted signals, whole window",10800
+streaming,9,stored numbers,running sums,72
+streaming,9,stored numbers,TOTAL,12889
+streaming,9,bytes with 16 bits per number,TOTAL,25778

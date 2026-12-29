@@ -1,0 +1,53 @@
+Dataset,Method,Fallback
+China,AutoK,75.28
+China,Fixed13,
+China,Fixed18,
+China,FixedK2_Adaptive,75.28
+China,Midpoint,
+China,NoConcentration,87.92
+China,NoPower,70.24000000000001
+China,NoStability,44.800000000000004
+China,PSD_K2,
+China,PSD_MatchedK,
+China,PowerOnly,28.08
+China,SingleScale,76.16000000000001
+China,Uniform_MatchedK,
+Austria,AutoK,10.888888888888888
+Austria,Fixed13,
+Austria,Fixed18,
+Austria,FixedK2_Adaptive,10.888888888888888
+Austria,Midpoint,
+Austria,NoConcentration,22.22222222222222
+Austria,NoPower,0.0
+Austria,NoStability,5.111111111111112
+Austria,PSD_K2,
+Austria,PSD_MatchedK,
+Austria,PowerOnly,23.11111111111111
+Austria,SingleScale,10.888888888888888
+Austria,Uniform_MatchedK,
+Germany IVa,AutoK,11.200000000000001
+Germany IVa,Fixed13,
+Germany IVa,Fixed18,
+Germany IVa,FixedK2_Adaptive,11.200000000000001
+Germany IVa,Midpoint,
+Germany IVa,NoConcentration,0.8
+Germany IVa,NoPower,0.0
+Germany IVa,NoStability,13.600000000000001
+Germany IVa,PSD_K2,
+Germany IVa,PSD_MatchedK,
+Germany IVa,PowerOnly,52.0
+Germany IVa,SingleScale,7.6
+Germany IVa,Uniform_MatchedK,
+Netherlands,AutoK,18.181818181818183
+Netherlands,Fixed13,
+Netherlands,Fixed18,
+Netherlands,FixedK2_Adaptive,18.181818181818183
+Netherlands,Midpoint,
+Netherlands,NoConcentration,9.927272727272728
+Netherlands,NoPower,6.1454545454545455
+Netherlands,NoStability,22.327272727272724
+Netherlands,PSD_K2,
+Netherlands,PSD_MatchedK,
+Netherlands,PowerOnly,20.763636363636365
+Netherlands,SingleScale,15.636363636363637
+Netherlands,Uniform_MatchedK,

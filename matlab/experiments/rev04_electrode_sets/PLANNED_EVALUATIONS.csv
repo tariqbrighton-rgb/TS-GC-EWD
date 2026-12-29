@@ -1,0 +1,14 @@
+Dataset,Montage,NChannels,Participants,PilotParticipants,CoreMethods,IterativeMethods,CoreFullFolds,CorePilotFolds,IterativeFullFolds,IterativePilotFolds
+Chinese,Common7,7,25,2,7,2,8750,70,2500,20
+Chinese,Full59,59,25,2,7,1,8750,70,1250,10
+Chinese,Motor16,16,25,2,7,2,8750,70,2500,20
+Chinese,Original20,20,25,2,7,1,8750,70,1250,10
+IV2a,Common7,7,9,1,7,2,3150,35,900,10
+IV2a,Full22,22,9,1,7,1,3150,35,450,5
+IV2a,Motor16,16,9,1,7,2,3150,35,900,10
+IVa,Common7,7,5,1,7,2,1750,35,500,10
+IVa,Full118,118,5,1,7,1,1750,35,250,5
+IVa,Motor16,16,5,1,7,2,1750,35,500,10
+IVa,Original21,21,5,1,7,1,1750,35,250,5
+Netherlands,Common7,7,55,1,7,2,19250,35,5500,10
+Netherlands,Full16,16,55,1,7,2,19250,35,5500,10

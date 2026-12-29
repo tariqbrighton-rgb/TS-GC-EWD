@@ -1,0 +1,7 @@
+Method,Reference,MeanBA,ReferenceBA,Difference,Low,High,p,Better,Worse,N,pHolm
+Linear discriminant analysis,Ridge logistic regression (paper),62.49812,62.39862,0.0995,-0.19632,0.39533,0.50583,50,44,94,0.72181
+"Support vector machine, linear",Ridge logistic regression (paper),62.31183,62.39862,-0.08679,-0.2745,0.10092,0.3609,41,50,94,0.72181
+"Support vector machine, radial",Ridge logistic regression (paper),61.96374,62.39862,-0.43488,-0.75876,-0.111,0.00904,34,59,94,0.03617
+k-nearest neighbours,Ridge logistic regression (paper),60.6615,62.39862,-1.73711,-2.18907,-1.28515,0.0,19,74,94,0.0
+Random forest,Ridge logistic regression (paper),62.01397,62.39862,-0.38465,-0.74748,-0.02181,0.03797,36,56,94,0.11391
+Small neural network,Ridge logistic regression (paper),61.96021,62.39862,-0.43841,-0.70686,-0.16995,0.00164,36,58,94,0.00822

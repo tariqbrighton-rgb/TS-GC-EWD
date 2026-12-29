@@ -1,0 +1,12 @@
+Dataset,Subject,Method,Rule,Repeat,Fold,BA,BAm,Margin,bd
+Chinese,S201,AutoK,minmax,9,1,50.0,58.3333333333333,0.0011187655991704,0.0
+Chinese,S217,AutoK,minmax,9,2,35.71428571428571,42.8571428571429,0.0294195391761922,0.0
+Chinese,S217,AutoK,relative,9,2,35.71428571428571,42.8571428571429,0.0294195391761922,0.0
+Netherlands,17,AutoK,relative,1,5,68.75,65.625,0.00193280039872,0.0
+Netherlands,26,AutoK,minmax,2,1,71.875,75.0,0.0001383954518937,0.0
+Netherlands,27,FixedK2_Adaptive,minmax,5,3,53.125,50.0,3.3006591591916434e-05,0.0
+Netherlands,27,FixedK2_Adaptive,relative,5,3,53.125,50.0,3.3006591591916434e-05,0.0
+Netherlands,38,AutoK,minmax,9,2,50.0,46.875,2.1946611019857225e-06,0.0
+Netherlands,38,AutoK,relative,9,2,50.0,46.875,2.1946611019857225e-06,0.0
+Netherlands,38,FixedK2_Adaptive,minmax,9,2,50.0,46.875,2.1946611019857225e-06,0.0
+Netherlands,38,FixedK2_Adaptive,relative,9,2,50.0,46.875,2.1946611019857225e-06,0.0

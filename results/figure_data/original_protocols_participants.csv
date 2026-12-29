@@ -1,0 +1,535 @@
+Experiment,Cohort,Participant,Condition,Measure,Value
+Exp3,China,S201,0-4.0 s,balanced accuracy (%),64.33
+Exp3,China,S201,0-2.0 s,balanced accuracy (%),61.67
+Exp3,China,S201,0.5-2.5 s,balanced accuracy (%),52.67
+Exp3,China,S201,0.5-3.5 s,balanced accuracy (%),64.0
+Exp3,China,S201,1.0-3.5 s,balanced accuracy (%),51.67
+Exp3,China,S202,0-4.0 s,balanced accuracy (%),56.75
+Exp3,China,S202,0-2.0 s,balanced accuracy (%),48.25
+Exp3,China,S202,0.5-2.5 s,balanced accuracy (%),49.0
+Exp3,China,S202,0.5-3.5 s,balanced accuracy (%),48.25
+Exp3,China,S202,1.0-3.5 s,balanced accuracy (%),48.5
+Exp3,China,S203,0-4.0 s,balanced accuracy (%),51.57
+Exp3,China,S203,0-2.0 s,balanced accuracy (%),55.39
+Exp3,China,S203,0.5-2.5 s,balanced accuracy (%),56.15
+Exp3,China,S203,0.5-3.5 s,balanced accuracy (%),47.95
+Exp3,China,S203,1.0-3.5 s,balanced accuracy (%),52.3
+Exp3,China,S204,0-4.0 s,balanced accuracy (%),56.14
+Exp3,China,S204,0-2.0 s,balanced accuracy (%),50.9
+Exp3,China,S204,0.5-2.5 s,balanced accuracy (%),48.33
+Exp3,China,S204,0.5-3.5 s,balanced accuracy (%),52.33
+Exp3,China,S204,1.0-3.5 s,balanced accuracy (%),51.71
+Exp3,China,S205,0-4.0 s,balanced accuracy (%),79.71
+Exp3,China,S205,0-2.0 s,balanced accuracy (%),77.57
+Exp3,China,S205,0.5-2.5 s,balanced accuracy (%),70.68
+Exp3,China,S205,0.5-3.5 s,balanced accuracy (%),75.54
+Exp3,China,S205,1.0-3.5 s,balanced accuracy (%),70.64
+Exp3,China,S206,0-4.0 s,balanced accuracy (%),89.39
+Exp3,China,S206,0-2.0 s,balanced accuracy (%),80.32
+Exp3,China,S206,0.5-2.5 s,balanced accuracy (%),83.36
+Exp3,China,S206,0.5-3.5 s,balanced accuracy (%),85.46
+Exp3,China,S206,1.0-3.5 s,balanced accuracy (%),84.71
+Exp3,China,S208,0-4.0 s,balanced accuracy (%),68.5
+Exp3,China,S208,0-2.0 s,balanced accuracy (%),73.75
+Exp3,China,S208,0.5-2.5 s,balanced accuracy (%),63.5
+Exp3,China,S208,0.5-3.5 s,balanced accuracy (%),51.5
+Exp3,China,S208,1.0-3.5 s,balanced accuracy (%),50.5
+Exp3,China,S209,0-4.0 s,balanced accuracy (%),56.68
+Exp3,China,S209,0-2.0 s,balanced accuracy (%),52.99
+Exp3,China,S209,0.5-2.5 s,balanced accuracy (%),55.2
+Exp3,China,S209,0.5-3.5 s,balanced accuracy (%),58.11
+Exp3,China,S209,1.0-3.5 s,balanced accuracy (%),54.05
+Exp3,China,S210,0-4.0 s,balanced accuracy (%),39.96
+Exp3,China,S210,0-2.0 s,balanced accuracy (%),46.86
+Exp3,China,S210,0.5-2.5 s,balanced accuracy (%),38.07
+Exp3,China,S210,0.5-3.5 s,balanced accuracy (%),53.25
+Exp3,China,S210,1.0-3.5 s,balanced accuracy (%),47.14
+Exp3,China,S211,0-4.0 s,balanced accuracy (%),76.29
+Exp3,China,S211,0-2.0 s,balanced accuracy (%),64.43
+Exp3,China,S211,0.5-2.5 s,balanced accuracy (%),60.21
+Exp3,China,S211,0.5-3.5 s,balanced accuracy (%),68.18
+Exp3,China,S211,1.0-3.5 s,balanced accuracy (%),69.64
+Exp3,China,S212,0-4.0 s,balanced accuracy (%),92.5
+Exp3,China,S212,0-2.0 s,balanced accuracy (%),87.75
+Exp3,China,S212,0.5-2.5 s,balanced accuracy (%),83.25
+Exp3,China,S212,0.5-3.5 s,balanced accuracy (%),91.25
+Exp3,China,S212,1.0-3.5 s,balanced accuracy (%),87.5
+Exp3,China,S213,0-4.0 s,balanced accuracy (%),70.09
+Exp3,China,S213,0-2.0 s,balanced accuracy (%),72.51
+Exp3,China,S213,0.5-2.5 s,balanced accuracy (%),61.5
+Exp3,China,S213,0.5-3.5 s,balanced accuracy (%),71.5
+Exp3,China,S213,1.0-3.5 s,balanced accuracy (%),65.98
+Exp3,China,S214,0-4.0 s,balanced accuracy (%),59.86
+Exp3,China,S214,0-2.0 s,balanced accuracy (%),51.35
+Exp3,China,S214,0.5-2.5 s,balanced accuracy (%),44.87
+Exp3,China,S214,0.5-3.5 s,balanced accuracy (%),58.63
+Exp3,China,S214,1.0-3.5 s,balanced accuracy (%),54.95
+Exp3,China,S215,0-4.0 s,balanced accuracy (%),62.0
+Exp3,China,S215,0-2.0 s,balanced accuracy (%),56.25
+Exp3,China,S215,0.5-2.5 s,balanced accuracy (%),63.0
+Exp3,China,S215,0.5-3.5 s,balanced accuracy (%),62.5
+Exp3,China,S215,1.0-3.5 s,balanced accuracy (%),61.0
+Exp3,China,S217,0-4.0 s,balanced accuracy (%),59.71
+Exp3,China,S217,0-2.0 s,balanced accuracy (%),46.29
+Exp3,China,S217,0.5-2.5 s,balanced accuracy (%),50.05
+Exp3,China,S217,0.5-3.5 s,balanced accuracy (%),43.24
+Exp3,China,S217,1.0-3.5 s,balanced accuracy (%),46.76
+Exp3,China,S219,0-4.0 s,balanced accuracy (%),56.04
+Exp3,China,S219,0-2.0 s,balanced accuracy (%),51.71
+Exp3,China,S219,0.5-2.5 s,balanced accuracy (%),48.46
+Exp3,China,S219,0.5-3.5 s,balanced accuracy (%),51.18
+Exp3,China,S219,1.0-3.5 s,balanced accuracy (%),54.29
+Exp3,China,S220,0-4.0 s,balanced accuracy (%),55.5
+Exp3,China,S220,0-2.0 s,balanced accuracy (%),48.5
+Exp3,China,S220,0.5-2.5 s,balanced accuracy (%),52.5
+Exp3,China,S220,0.5-3.5 s,balanced accuracy (%),60.75
+Exp3,China,S220,1.0-3.5 s,balanced accuracy (%),54.0
+Exp3,China,S221,0-4.0 s,balanced accuracy (%),65.5
+Exp3,China,S221,0-2.0 s,balanced accuracy (%),61.21
+Exp3,China,S221,0.5-2.5 s,balanced accuracy (%),66.61
+Exp3,China,S221,0.5-3.5 s,balanced accuracy (%),66.43
+Exp3,China,S221,1.0-3.5 s,balanced accuracy (%),70.0
+Exp3,China,S222,0-4.0 s,balanced accuracy (%),68.57
+Exp3,China,S222,0-2.0 s,balanced accuracy (%),60.0
+Exp3,China,S222,0.5-2.5 s,balanced accuracy (%),67.43
+Exp3,China,S222,0.5-3.5 s,balanced accuracy (%),69.71
+Exp3,China,S222,1.0-3.5 s,balanced accuracy (%),58.29
+Exp3,China,S223,0-4.0 s,balanced accuracy (%),58.25
+Exp3,China,S223,0-2.0 s,balanced accuracy (%),51.5
+Exp3,China,S223,0.5-2.5 s,balanced accuracy (%),53.25
+Exp3,China,S223,0.5-3.5 s,balanced accuracy (%),57.5
+Exp3,China,S223,1.0-3.5 s,balanced accuracy (%),49.0
+Exp3,China,S224,0-4.0 s,balanced accuracy (%),59.25
+Exp3,China,S224,0-2.0 s,balanced accuracy (%),55.75
+Exp3,China,S224,0.5-2.5 s,balanced accuracy (%),55.89
+Exp3,China,S224,0.5-3.5 s,balanced accuracy (%),57.82
+Exp3,China,S224,1.0-3.5 s,balanced accuracy (%),57.86
+Exp3,China,S225,0-4.0 s,balanced accuracy (%),61.42
+Exp3,China,S225,0-2.0 s,balanced accuracy (%),57.86
+Exp3,China,S225,0.5-2.5 s,balanced accuracy (%),41.43
+Exp3,China,S225,0.5-3.5 s,balanced accuracy (%),55.08
+Exp3,China,S225,1.0-3.5 s,balanced accuracy (%),52.96
+Exp3,China,S226,0-4.0 s,balanced accuracy (%),85.75
+Exp3,China,S226,0-2.0 s,balanced accuracy (%),74.5
+Exp3,China,S226,0.5-2.5 s,balanced accuracy (%),80.0
+Exp3,China,S226,0.5-3.5 s,balanced accuracy (%),79.5
+Exp3,China,S226,1.0-3.5 s,balanced accuracy (%),84.5
+Exp3,China,S227,0-4.0 s,balanced accuracy (%),76.25
+Exp3,China,S227,0-2.0 s,balanced accuracy (%),53.5
+Exp3,China,S227,0.5-2.5 s,balanced accuracy (%),66.25
+Exp3,China,S227,0.5-3.5 s,balanced accuracy (%),76.25
+Exp3,China,S227,1.0-3.5 s,balanced accuracy (%),74.5
+Exp3,China,S228,0-4.0 s,balanced accuracy (%),88.5
+Exp3,China,S228,0-2.0 s,balanced accuracy (%),81.75
+Exp3,China,S228,0.5-2.5 s,balanced accuracy (%),92.25
+Exp3,China,S228,0.5-3.5 s,balanced accuracy (%),90.0
+Exp3,China,S228,1.0-3.5 s,balanced accuracy (%),86.5
+Exp5,Netherlands,1,0.5-3.5 s,balanced accuracy (%),47.5
+Exp5,Netherlands,1,1.5-5.0 s,balanced accuracy (%),62.5
+Exp5,Netherlands,1,pre-cue,balanced accuracy (%),60.0
+Exp5,Netherlands,2,0.5-3.5 s,balanced accuracy (%),50.0
+Exp5,Netherlands,2,1.5-5.0 s,balanced accuracy (%),52.5
+Exp5,Netherlands,2,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,3,0.5-3.5 s,balanced accuracy (%),52.5
+Exp5,Netherlands,3,1.5-5.0 s,balanced accuracy (%),70.0
+Exp5,Netherlands,3,pre-cue,balanced accuracy (%),55.0
+Exp5,Netherlands,4,0.5-3.5 s,balanced accuracy (%),50.0
+Exp5,Netherlands,4,1.5-5.0 s,balanced accuracy (%),65.0
+Exp5,Netherlands,4,pre-cue,balanced accuracy (%),45.0
+Exp5,Netherlands,5,0.5-3.5 s,balanced accuracy (%),65.0
+Exp5,Netherlands,5,1.5-5.0 s,balanced accuracy (%),75.0
+Exp5,Netherlands,5,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,6,0.5-3.5 s,balanced accuracy (%),50.0
+Exp5,Netherlands,6,1.5-5.0 s,balanced accuracy (%),52.5
+Exp5,Netherlands,6,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,7,0.5-3.5 s,balanced accuracy (%),65.0
+Exp5,Netherlands,7,1.5-5.0 s,balanced accuracy (%),57.5
+Exp5,Netherlands,7,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,8,0.5-3.5 s,balanced accuracy (%),50.0
+Exp5,Netherlands,8,1.5-5.0 s,balanced accuracy (%),50.0
+Exp5,Netherlands,8,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,9,0.5-3.5 s,balanced accuracy (%),42.5
+Exp5,Netherlands,9,1.5-5.0 s,balanced accuracy (%),57.5
+Exp5,Netherlands,9,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,10,0.5-3.5 s,balanced accuracy (%),47.5
+Exp5,Netherlands,10,1.5-5.0 s,balanced accuracy (%),47.5
+Exp5,Netherlands,10,pre-cue,balanced accuracy (%),40.0
+Exp5,Netherlands,11,0.5-3.5 s,balanced accuracy (%),52.5
+Exp5,Netherlands,11,1.5-5.0 s,balanced accuracy (%),47.5
+Exp5,Netherlands,11,pre-cue,balanced accuracy (%),45.0
+Exp5,Netherlands,12,0.5-3.5 s,balanced accuracy (%),80.0
+Exp5,Netherlands,12,1.5-5.0 s,balanced accuracy (%),70.0
+Exp5,Netherlands,12,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,13,0.5-3.5 s,balanced accuracy (%),50.0
+Exp5,Netherlands,13,1.5-5.0 s,balanced accuracy (%),52.5
+Exp5,Netherlands,13,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,14,0.5-3.5 s,balanced accuracy (%),60.0
+Exp5,Netherlands,14,1.5-5.0 s,balanced accuracy (%),60.0
+Exp5,Netherlands,14,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,15,0.5-3.5 s,balanced accuracy (%),55.0
+Exp5,Netherlands,15,1.5-5.0 s,balanced accuracy (%),55.0
+Exp5,Netherlands,15,pre-cue,balanced accuracy (%),62.5
+Exp5,Netherlands,16,0.5-3.5 s,balanced accuracy (%),62.5
+Exp5,Netherlands,16,1.5-5.0 s,balanced accuracy (%),42.5
+Exp5,Netherlands,16,pre-cue,balanced accuracy (%),42.5
+Exp5,Netherlands,17,0.5-3.5 s,balanced accuracy (%),65.0
+Exp5,Netherlands,17,1.5-5.0 s,balanced accuracy (%),85.0
+Exp5,Netherlands,17,pre-cue,balanced accuracy (%),62.5
+Exp5,Netherlands,18,0.5-3.5 s,balanced accuracy (%),55.0
+Exp5,Netherlands,18,1.5-5.0 s,balanced accuracy (%),52.5
+Exp5,Netherlands,18,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,19,0.5-3.5 s,balanced accuracy (%),87.5
+Exp5,Netherlands,19,1.5-5.0 s,balanced accuracy (%),90.0
+Exp5,Netherlands,19,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,20,0.5-3.5 s,balanced accuracy (%),55.0
+Exp5,Netherlands,20,1.5-5.0 s,balanced accuracy (%),60.0
+Exp5,Netherlands,20,pre-cue,balanced accuracy (%),45.0
+Exp5,Netherlands,21,0.5-3.5 s,balanced accuracy (%),52.5
+Exp5,Netherlands,21,1.5-5.0 s,balanced accuracy (%),50.0
+Exp5,Netherlands,21,pre-cue,balanced accuracy (%),45.0
+Exp5,Netherlands,22,0.5-3.5 s,balanced accuracy (%),45.0
+Exp5,Netherlands,22,1.5-5.0 s,balanced accuracy (%),50.0
+Exp5,Netherlands,22,pre-cue,balanced accuracy (%),65.0
+Exp5,Netherlands,23,0.5-3.5 s,balanced accuracy (%),52.5
+Exp5,Netherlands,23,1.5-5.0 s,balanced accuracy (%),55.0
+Exp5,Netherlands,23,pre-cue,balanced accuracy (%),60.0
+Exp5,Netherlands,24,0.5-3.5 s,balanced accuracy (%),60.0
+Exp5,Netherlands,24,1.5-5.0 s,balanced accuracy (%),50.0
+Exp5,Netherlands,24,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,25,0.5-3.5 s,balanced accuracy (%),47.5
+Exp5,Netherlands,25,1.5-5.0 s,balanced accuracy (%),57.5
+Exp5,Netherlands,25,pre-cue,balanced accuracy (%),70.0
+Exp5,Netherlands,26,0.5-3.5 s,balanced accuracy (%),45.0
+Exp5,Netherlands,26,1.5-5.0 s,balanced accuracy (%),55.0
+Exp5,Netherlands,26,pre-cue,balanced accuracy (%),55.0
+Exp5,Netherlands,27,0.5-3.5 s,balanced accuracy (%),50.0
+Exp5,Netherlands,27,1.5-5.0 s,balanced accuracy (%),62.5
+Exp5,Netherlands,27,pre-cue,balanced accuracy (%),47.5
+Exp5,Netherlands,28,0.5-3.5 s,balanced accuracy (%),47.5
+Exp5,Netherlands,28,1.5-5.0 s,balanced accuracy (%),55.0
+Exp5,Netherlands,28,pre-cue,balanced accuracy (%),55.0
+Exp5,Netherlands,29,0.5-3.5 s,balanced accuracy (%),60.0
+Exp5,Netherlands,29,1.5-5.0 s,balanced accuracy (%),62.5
+Exp5,Netherlands,29,pre-cue,balanced accuracy (%),42.5
+Exp5,Netherlands,30,0.5-3.5 s,balanced accuracy (%),47.5
+Exp5,Netherlands,30,1.5-5.0 s,balanced accuracy (%),57.5
+Exp5,Netherlands,30,pre-cue,balanced accuracy (%),47.5
+Exp5,Netherlands,31,0.5-3.5 s,balanced accuracy (%),52.5
+Exp5,Netherlands,31,1.5-5.0 s,balanced accuracy (%),50.0
+Exp5,Netherlands,31,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,32,0.5-3.5 s,balanced accuracy (%),55.0
+Exp5,Netherlands,32,1.5-5.0 s,balanced accuracy (%),62.5
+Exp5,Netherlands,32,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,33,0.5-3.5 s,balanced accuracy (%),70.0
+Exp5,Netherlands,33,1.5-5.0 s,balanced accuracy (%),70.0
+Exp5,Netherlands,33,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,34,0.5-3.5 s,balanced accuracy (%),52.5
+Exp5,Netherlands,34,1.5-5.0 s,balanced accuracy (%),57.5
+Exp5,Netherlands,34,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,35,0.5-3.5 s,balanced accuracy (%),62.5
+Exp5,Netherlands,35,1.5-5.0 s,balanced accuracy (%),60.0
+Exp5,Netherlands,35,pre-cue,balanced accuracy (%),50.0
+Exp5,Netherlands,36,0.5-3.5 s,balanced accuracy (%),70.0
+Exp5,Netherlands,36,1.5-5.0 s,balanced accuracy (%),70.0
+Exp5,Netherlands,36,pre-cue,balanced accuracy (%),55.0
+Exp5,Netherlands,37,0.5-3.5 s,balanced accuracy (%),65.0
+Exp5,Netherlands,37,1.5-5.0 s,balanced accuracy (%),70.0
+Exp5,Netherlands,37,pre-cue,balanced accuracy (%),47.5
+Exp5,Netherlands,38,0.5-3.5 s,balanced accuracy (%),55.0
+Exp5,Netherlands,38,1.5-5.0 s,balanced accuracy (%),60.0
+Exp5,Netherlands,38,pre-cue,balanced accuracy (%),57.5
+Exp5,Netherlands,39,0.5-3.5 s,balanced accuracy (%),45.0
+Exp5,Netherlands,39,1.5-5.0 s,balanced accuracy (%),50.0
+Exp5,Netherlands,39,pre-cue,balanced accuracy (%),42.5
+Exp5,Netherlands,40,0.5-3.5 s,balanced accuracy (%),62.5
+Exp5,Netherlands,40,1.5-5.0 s,balanced accuracy (%),65.0
+Exp5,Netherlands,40,pre-cue,balanced accuracy (%),40.0
+Exp5,Netherlands,41,0.5-3.5 s,balanced accuracy (%),57.5
+Exp5,Netherlands,41,1.5-5.0 s,balanced accuracy (%),85.0
+Exp5,Netherlands,41,pre-cue,balanced accuracy (%),62.5
+Exp5,Netherlands,42,0.5-3.5 s,balanced accuracy (%),77.5
+Exp5,Netherlands,42,1.5-5.0 s,balanced accuracy (%),87.5
+Exp5,Netherlands,42,pre-cue,balanced accuracy (%),40.0
+Exp5,Netherlands,43,0.5-3.5 s,balanced accuracy (%),52.5
+Exp5,Netherlands,43,1.5-5.0 s,balanced accuracy (%),52.5
+Exp5,Netherlands,43,pre-cue,balanced accuracy (%),57.5
+Exp5,Netherlands,44,0.5-3.5 s,balanced accuracy (%),67.5
+Exp5,Netherlands,44,1.5-5.0 s,balanced accuracy (%),65.0
+Exp5,Netherlands,44,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,45,0.5-3.5 s,balanced accuracy (%),52.5
+Exp5,Netherlands,45,1.5-5.0 s,balanced accuracy (%),55.0
+Exp5,Netherlands,45,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,46,0.5-3.5 s,balanced accuracy (%),80.0
+Exp5,Netherlands,46,1.5-5.0 s,balanced accuracy (%),85.0
+Exp5,Netherlands,46,pre-cue,balanced accuracy (%),55.0
+Exp5,Netherlands,47,0.5-3.5 s,balanced accuracy (%),80.0
+Exp5,Netherlands,47,1.5-5.0 s,balanced accuracy (%),95.0
+Exp5,Netherlands,47,pre-cue,balanced accuracy (%),55.0
+Exp5,Netherlands,48,0.5-3.5 s,balanced accuracy (%),45.0
+Exp5,Netherlands,48,1.5-5.0 s,balanced accuracy (%),62.5
+Exp5,Netherlands,48,pre-cue,balanced accuracy (%),35.0
+Exp5,Netherlands,49,0.5-3.5 s,balanced accuracy (%),62.5
+Exp5,Netherlands,49,1.5-5.0 s,balanced accuracy (%),57.5
+Exp5,Netherlands,49,pre-cue,balanced accuracy (%),55.0
+Exp5,Netherlands,50,0.5-3.5 s,balanced accuracy (%),60.0
+Exp5,Netherlands,50,1.5-5.0 s,balanced accuracy (%),90.0
+Exp5,Netherlands,50,pre-cue,balanced accuracy (%),55.0
+Exp5,Netherlands,51,0.5-3.5 s,balanced accuracy (%),62.5
+Exp5,Netherlands,51,1.5-5.0 s,balanced accuracy (%),67.5
+Exp5,Netherlands,51,pre-cue,balanced accuracy (%),52.5
+Exp5,Netherlands,52,0.5-3.5 s,balanced accuracy (%),77.5
+Exp5,Netherlands,52,1.5-5.0 s,balanced accuracy (%),65.0
+Exp5,Netherlands,52,pre-cue,balanced accuracy (%),65.0
+Exp5,Netherlands,53,0.5-3.5 s,balanced accuracy (%),65.0
+Exp5,Netherlands,53,1.5-5.0 s,balanced accuracy (%),82.5
+Exp5,Netherlands,53,pre-cue,balanced accuracy (%),57.5
+Exp5,Netherlands,54,0.5-3.5 s,balanced accuracy (%),50.0
+Exp5,Netherlands,54,1.5-5.0 s,balanced accuracy (%),50.0
+Exp5,Netherlands,54,pre-cue,balanced accuracy (%),45.0
+Exp5,Netherlands,55,0.5-3.5 s,balanced accuracy (%),87.5
+Exp5,Netherlands,55,1.5-5.0 s,balanced accuracy (%),92.5
+Exp5,Netherlands,55,pre-cue,balanced accuracy (%),45.0
+Exp4,Austria,A01,CSP,balanced accuracy (%),88.57
+Exp4,Austria,A01,FBCSP,balanced accuracy (%),92.16
+Exp4,Austria,A01,K=2,balanced accuracy (%),87.88
+Exp4,Austria,A01,Auto-K,balanced accuracy (%),87.88
+Exp4,Austria,A02,CSP,balanced accuracy (%),54.33
+Exp4,Austria,A02,FBCSP,balanced accuracy (%),53.01
+Exp4,Austria,A02,K=2,balanced accuracy (%),52.75
+Exp4,Austria,A02,Auto-K,balanced accuracy (%),52.75
+Exp4,Austria,A03,CSP,balanced accuracy (%),97.01
+Exp4,Austria,A03,FBCSP,balanced accuracy (%),85.07
+Exp4,Austria,A03,K=2,balanced accuracy (%),93.28
+Exp4,Austria,A03,Auto-K,balanced accuracy (%),94.03
+Exp4,Austria,A04,CSP,balanced accuracy (%),58.29
+Exp4,Austria,A04,FBCSP,balanced accuracy (%),62.44
+Exp4,Austria,A04,K=2,balanced accuracy (%),60.93
+Exp4,Austria,A04,Auto-K,balanced accuracy (%),60.93
+Exp4,Austria,A05,CSP,balanced accuracy (%),51.43
+Exp4,Austria,A05,FBCSP,balanced accuracy (%),57.14
+Exp4,Austria,A05,K=2,balanced accuracy (%),50.0
+Exp4,Austria,A05,Auto-K,balanced accuracy (%),50.0
+Exp4,Austria,A06,CSP,balanced accuracy (%),68.15
+Exp4,Austria,A06,FBCSP,balanced accuracy (%),65.23
+Exp4,Austria,A06,K=2,balanced accuracy (%),60.76
+Exp4,Austria,A06,Auto-K,balanced accuracy (%),60.76
+Exp4,Austria,A07,CSP,balanced accuracy (%),68.85
+Exp4,Austria,A07,FBCSP,balanced accuracy (%),89.44
+Exp4,Austria,A07,K=2,balanced accuracy (%),87.14
+Exp4,Austria,A07,Auto-K,balanced accuracy (%),87.14
+Exp4,Austria,A08,CSP,balanced accuracy (%),97.75
+Exp4,Austria,A08,FBCSP,balanced accuracy (%),92.6
+Exp4,Austria,A08,K=2,balanced accuracy (%),96.3
+Exp4,Austria,A08,Auto-K,balanced accuracy (%),93.36
+Exp4,Austria,A09,CSP,balanced accuracy (%),89.96
+Exp4,Austria,A09,FBCSP,balanced accuracy (%),76.89
+Exp4,Austria,A09,K=2,balanced accuracy (%),86.09
+Exp4,Austria,A09,Auto-K,balanced accuracy (%),86.09
+Exp6,Germany IVa,aa,Band power,accuracy (%),87.62
+Exp6,Germany IVa,al,Band power,accuracy (%),89.11
+Exp6,Germany IVa,av,Band power,accuracy (%),66.79
+Exp6,Germany IVa,aw,Band power,accuracy (%),80.36
+Exp6,Germany IVa,ay,Band power,accuracy (%),67.86
+Exp6,Germany IVa,aa,CSP,accuracy (%),86.73
+Exp6,Germany IVa,al,CSP,accuracy (%),98.21
+Exp6,Germany IVa,av,CSP,accuracy (%),65.95
+Exp6,Germany IVa,aw,CSP,accuracy (%),85.89
+Exp6,Germany IVa,ay,CSP,accuracy (%),92.5
+Exp6,Germany IVa,aa,FBCSP,accuracy (%),91.67
+Exp6,Germany IVa,al,FBCSP,accuracy (%),99.55
+Exp6,Germany IVa,av,FBCSP,accuracy (%),62.62
+Exp6,Germany IVa,aw,FBCSP,accuracy (%),81.96
+Exp6,Germany IVa,ay,FBCSP,accuracy (%),79.29
+Exp6,Germany IVa,aa,TS-GC-EWD,accuracy (%),84.11
+Exp6,Germany IVa,al,TS-GC-EWD,accuracy (%),97.46
+Exp6,Germany IVa,av,TS-GC-EWD,accuracy (%),69.29
+Exp6,Germany IVa,aw,TS-GC-EWD,accuracy (%),81.96
+Exp6,Germany IVa,ay,TS-GC-EWD,accuracy (%),81.07
+Exp15,China,S201,Mode 1,correlation r,0.633
+Exp15,China,S201,Mode 2,correlation r,0.57
+Exp15,China,S202,Mode 1,correlation r,0.651
+Exp15,China,S202,Mode 2,correlation r,0.347
+Exp15,China,S203,Mode 1,correlation r,0.669
+Exp15,China,S203,Mode 2,correlation r,0.471
+Exp15,China,S204,Mode 1,correlation r,0.773
+Exp15,China,S204,Mode 2,correlation r,0.602
+Exp15,China,S205,Mode 1,correlation r,0.572
+Exp15,China,S205,Mode 2,correlation r,0.833
+Exp15,China,S206,Mode 1,correlation r,0.883
+Exp15,China,S206,Mode 2,correlation r,0.453
+Exp15,China,S208,Mode 1,correlation r,0.694
+Exp15,China,S208,Mode 2,correlation r,0.597
+Exp15,China,S209,Mode 1,correlation r,0.741
+Exp15,China,S209,Mode 2,correlation r,0.744
+Exp15,China,S210,Mode 1,correlation r,0.725
+Exp15,China,S210,Mode 2,correlation r,0.361
+Exp15,China,S211,Mode 1,correlation r,0.526
+Exp15,China,S211,Mode 2,correlation r,0.466
+Exp15,China,S212,Mode 1,correlation r,0.901
+Exp15,China,S212,Mode 2,correlation r,0.359
+Exp15,China,S213,Mode 1,correlation r,0.784
+Exp15,China,S213,Mode 2,correlation r,0.488
+Exp15,China,S214,Mode 1,correlation r,0.536
+Exp15,China,S214,Mode 2,correlation r,0.47
+Exp15,China,S215,Mode 1,correlation r,0.882
+Exp15,China,S215,Mode 2,correlation r,0.655
+Exp15,China,S217,Mode 1,correlation r,0.417
+Exp15,China,S217,Mode 2,correlation r,0.288
+Exp15,China,S219,Mode 1,correlation r,0.275
+Exp15,China,S219,Mode 2,correlation r,0.391
+Exp15,China,S220,Mode 1,correlation r,0.777
+Exp15,China,S220,Mode 2,correlation r,0.403
+Exp15,China,S221,Mode 1,correlation r,0.654
+Exp15,China,S221,Mode 2,correlation r,0.72
+Exp15,China,S222,Mode 1,correlation r,0.829
+Exp15,China,S222,Mode 2,correlation r,0.442
+Exp15,China,S223,Mode 1,correlation r,0.733
+Exp15,China,S223,Mode 2,correlation r,0.555
+Exp15,China,S224,Mode 1,correlation r,0.769
+Exp15,China,S224,Mode 2,correlation r,0.39
+Exp15,China,S225,Mode 1,correlation r,0.447
+Exp15,China,S225,Mode 2,correlation r,0.43
+Exp15,China,S226,Mode 1,correlation r,0.885
+Exp15,China,S226,Mode 2,correlation r,0.714
+Exp15,China,S227,Mode 1,correlation r,0.895
+Exp15,China,S227,Mode 2,correlation r,0.537
+Exp15,China,S228,Mode 1,correlation r,0.863
+Exp15,China,S228,Mode 2,correlation r,0.526
+Exp15,Austria,A01,Mode 1,correlation r,0.569
+Exp15,Austria,A01,Mode 2,correlation r,0.983
+Exp15,Austria,A02,Mode 1,correlation r,0.758
+Exp15,Austria,A02,Mode 2,correlation r,0.653
+Exp15,Austria,A03,Mode 1,correlation r,0.444
+Exp15,Austria,A03,Mode 2,correlation r,0.99
+Exp15,Austria,A04,Mode 1,correlation r,0.515
+Exp15,Austria,A04,Mode 2,correlation r,0.95
+Exp15,Austria,A05,Mode 1,correlation r,0.633
+Exp15,Austria,A05,Mode 2,correlation r,0.734
+Exp15,Austria,A06,Mode 1,correlation r,0.68
+Exp15,Austria,A06,Mode 2,correlation r,0.838
+Exp15,Austria,A07,Mode 1,correlation r,0.895
+Exp15,Austria,A07,Mode 2,correlation r,0.716
+Exp15,Austria,A08,Mode 1,correlation r,0.983
+Exp15,Austria,A08,Mode 2,correlation r,0.963
+Exp15,Austria,A09,Mode 1,correlation r,0.673
+Exp15,Austria,A09,Mode 2,correlation r,0.982
+Exp15,Germany IVa,aa,Mode 1,correlation r,0.613
+Exp15,Germany IVa,aa,Mode 2,correlation r,0.932
+Exp15,Germany IVa,al,Mode 1,correlation r,0.874
+Exp15,Germany IVa,al,Mode 2,correlation r,0.958
+Exp15,Germany IVa,av,Mode 1,correlation r,0.491
+Exp15,Germany IVa,av,Mode 2,correlation r,0.746
+Exp15,Germany IVa,aw,Mode 1,correlation r,0.421
+Exp15,Germany IVa,aw,Mode 2,correlation r,0.72
+Exp15,Germany IVa,ay,Mode 1,correlation r,0.377
+Exp15,Germany IVa,ay,Mode 2,correlation r,0.885
+Exp15,Netherlands,1,Mode 1,correlation r,0.345
+Exp15,Netherlands,1,Mode 2,correlation r,0.403
+Exp15,Netherlands,2,Mode 1,correlation r,0.647
+Exp15,Netherlands,2,Mode 2,correlation r,0.632
+Exp15,Netherlands,3,Mode 1,correlation r,0.433
+Exp15,Netherlands,3,Mode 2,correlation r,0.41
+Exp15,Netherlands,4,Mode 1,correlation r,0.698
+Exp15,Netherlands,4,Mode 2,correlation r,0.796
+Exp15,Netherlands,5,Mode 1,correlation r,0.619
+Exp15,Netherlands,5,Mode 2,correlation r,0.908
+Exp15,Netherlands,6,Mode 1,correlation r,0.442
+Exp15,Netherlands,6,Mode 2,correlation r,0.396
+Exp15,Netherlands,7,Mode 1,correlation r,0.673
+Exp15,Netherlands,7,Mode 2,correlation r,0.439
+Exp15,Netherlands,8,Mode 1,correlation r,0.672
+Exp15,Netherlands,8,Mode 2,correlation r,0.731
+Exp15,Netherlands,9,Mode 1,correlation r,0.531
+Exp15,Netherlands,9,Mode 2,correlation r,0.555
+Exp15,Netherlands,10,Mode 1,correlation r,0.31
+Exp15,Netherlands,10,Mode 2,correlation r,0.317
+Exp15,Netherlands,11,Mode 1,correlation r,0.787
+Exp15,Netherlands,11,Mode 2,correlation r,0.477
+Exp15,Netherlands,12,Mode 1,correlation r,0.317
+Exp15,Netherlands,12,Mode 2,correlation r,0.848
+Exp15,Netherlands,13,Mode 1,correlation r,0.738
+Exp15,Netherlands,13,Mode 2,correlation r,0.846
+Exp15,Netherlands,14,Mode 1,correlation r,0.403
+Exp15,Netherlands,14,Mode 2,correlation r,0.399
+Exp15,Netherlands,15,Mode 1,correlation r,0.825
+Exp15,Netherlands,15,Mode 2,correlation r,0.494
+Exp15,Netherlands,16,Mode 1,correlation r,0.55
+Exp15,Netherlands,16,Mode 2,correlation r,0.582
+Exp15,Netherlands,17,Mode 1,correlation r,0.588
+Exp15,Netherlands,17,Mode 2,correlation r,0.643
+Exp15,Netherlands,18,Mode 1,correlation r,0.345
+Exp15,Netherlands,18,Mode 2,correlation r,0.554
+Exp15,Netherlands,19,Mode 1,correlation r,0.689
+Exp15,Netherlands,19,Mode 2,correlation r,0.923
+Exp15,Netherlands,20,Mode 1,correlation r,0.388
+Exp15,Netherlands,20,Mode 2,correlation r,0.413
+Exp15,Netherlands,21,Mode 1,correlation r,0.371
+Exp15,Netherlands,21,Mode 2,correlation r,0.369
+Exp15,Netherlands,22,Mode 1,correlation r,0.51
+Exp15,Netherlands,22,Mode 2,correlation r,0.698
+Exp15,Netherlands,23,Mode 1,correlation r,0.672
+Exp15,Netherlands,23,Mode 2,correlation r,0.448
+Exp15,Netherlands,24,Mode 1,correlation r,0.243
+Exp15,Netherlands,24,Mode 2,correlation r,0.411
+Exp15,Netherlands,25,Mode 1,correlation r,0.48
+Exp15,Netherlands,25,Mode 2,correlation r,0.283
+Exp15,Netherlands,26,Mode 1,correlation r,0.67
+Exp15,Netherlands,26,Mode 2,correlation r,0.572
+Exp15,Netherlands,27,Mode 1,correlation r,0.593
+Exp15,Netherlands,27,Mode 2,correlation r,0.847
+Exp15,Netherlands,28,Mode 1,correlation r,0.506
+Exp15,Netherlands,28,Mode 2,correlation r,0.606
+Exp15,Netherlands,29,Mode 1,correlation r,0.633
+Exp15,Netherlands,29,Mode 2,correlation r,0.528
+Exp15,Netherlands,30,Mode 1,correlation r,0.487
+Exp15,Netherlands,30,Mode 2,correlation r,0.591
+Exp15,Netherlands,31,Mode 1,correlation r,0.457
+Exp15,Netherlands,31,Mode 2,correlation r,0.518
+Exp15,Netherlands,32,Mode 1,correlation r,0.51
+Exp15,Netherlands,32,Mode 2,correlation r,0.916
+Exp15,Netherlands,33,Mode 1,correlation r,0.568
+Exp15,Netherlands,33,Mode 2,correlation r,0.729
+Exp15,Netherlands,34,Mode 1,correlation r,0.394
+Exp15,Netherlands,34,Mode 2,correlation r,0.338
+Exp15,Netherlands,35,Mode 1,correlation r,0.604
+Exp15,Netherlands,35,Mode 2,correlation r,0.768
+Exp15,Netherlands,36,Mode 1,correlation r,0.514
+Exp15,Netherlands,36,Mode 2,correlation r,0.872
+Exp15,Netherlands,37,Mode 1,correlation r,0.47
+Exp15,Netherlands,37,Mode 2,correlation r,0.93
+Exp15,Netherlands,38,Mode 1,correlation r,0.571
+Exp15,Netherlands,38,Mode 2,correlation r,0.544
+Exp15,Netherlands,39,Mode 1,correlation r,0.505
+Exp15,Netherlands,39,Mode 2,correlation r,0.208
+Exp15,Netherlands,40,Mode 1,correlation r,0.696
+Exp15,Netherlands,40,Mode 2,correlation r,0.503
+Exp15,Netherlands,41,Mode 1,correlation r,0.65
+Exp15,Netherlands,41,Mode 2,correlation r,0.816
+Exp15,Netherlands,42,Mode 1,correlation r,0.493
+Exp15,Netherlands,42,Mode 2,correlation r,0.746
+Exp15,Netherlands,43,Mode 1,correlation r,0.284
+Exp15,Netherlands,43,Mode 2,correlation r,0.359
+Exp15,Netherlands,44,Mode 1,correlation r,0.676
+Exp15,Netherlands,44,Mode 2,correlation r,0.752
+Exp15,Netherlands,45,Mode 1,correlation r,0.473
+Exp15,Netherlands,45,Mode 2,correlation r,0.664
+Exp15,Netherlands,46,Mode 1,correlation r,0.59
+Exp15,Netherlands,46,Mode 2,correlation r,0.964
+Exp15,Netherlands,47,Mode 1,correlation r,0.5
+Exp15,Netherlands,47,Mode 2,correlation r,0.957
+Exp15,Netherlands,48,Mode 1,correlation r,0.551
+Exp15,Netherlands,48,Mode 2,correlation r,0.726
+Exp15,Netherlands,49,Mode 1,correlation r,0.492
+Exp15,Netherlands,49,Mode 2,correlation r,0.628
+Exp15,Netherlands,50,Mode 1,correlation r,0.573
+Exp15,Netherlands,50,Mode 2,correlation r,0.845
+Exp15,Netherlands,51,Mode 1,correlation r,0.743
+Exp15,Netherlands,51,Mode 2,correlation r,0.629
+Exp15,Netherlands,52,Mode 1,correlation r,0.446
+Exp15,Netherlands,52,Mode 2,correlation r,0.898
+Exp15,Netherlands,53,Mode 1,correlation r,0.338
+Exp15,Netherlands,53,Mode 2,correlation r,0.914
+Exp15,Netherlands,54,Mode 1,correlation r,0.372
+Exp15,Netherlands,54,Mode 2,correlation r,0.641
+Exp15,Netherlands,55,Mode 1,correlation r,0.693
+Exp15,Netherlands,55,Mode 2,correlation r,0.951
