@@ -69,7 +69,7 @@ python tests/test_languages.py
 python tests/test_languages.py --browser
 ```
 
-The first command checks Python against stored MATLAB fixtures. The second also runs JavaScript against the same fixtures and requires Chrome, Chromium or Edge. The fixtures exercise both scaling rules, edge cases and decoder predictions. To run MATLAB input validation, execute `run('tests/test_input_checks.m')` in MATLAB. See [installation](docs/02_installation.md) for toolboxes and the browser API.
+The first command checks Python against stored MATLAB fixtures. The second also runs JavaScript against the same fixtures and requires Chrome, Chromium or Edge. The fixtures exercise both scaling rules, edge cases and decoder predictions. The [Software verification workflow](https://github.com/tariqbrighton-rgb/TS-GC-EWD/actions/workflows/software-verification.yml) runs the synthetic example and both parity checks on Ubuntu and Windows. It uses the checked-in MATLAB outputs as references. To run MATLAB input validation, execute `run('tests/test_input_checks.m')` in MATLAB. See [installation](docs/02_installation.md) for toolboxes and the browser API.
 
 ## Two versions
 
