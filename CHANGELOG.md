@@ -6,7 +6,7 @@
 
 - Version 1.0 is still available: `TSGCEWD(fs, scaling="minmax")` in Python, `cfg.candidateScaling = 'minmax'` in MATLAB (set in `EXPERIMENT_B_CONFIG.m`), and `"minmax"` as the last argument of `TSGCEWD.fit` in the browser. The article uses version 1.0.
 - EEG, 94 participants: 517 of 4,700 automatic and 73 of 4,700 two-mode partitions change. Mean balanced accuracy changes by -0.02 and -0.01 points.
-- The simulation learner of Experiment 1 becomes worse with the new scaling (exact count in 52 instead of 73 of 80 runs). It keeps version 1.0. See `results/candidate_scaling`.
+- In a paired sensitivity run with the Experiment 1 *synthetic* learner, relative-to-best scaling gave 52/80 exact mode counts (65.0%) versus 73/80 with min–max scaling. The held-out manuscript benchmark retains min–max. See [result provenance](docs/08_result_provenance.md).
 
 **Classifier in Python and in the browser.** At most 50 features, and at most half as many as training trials, are used, as in MATLAB. The Python solver now runs until it has converged. A feature that does not vary over the training trials is now left out, as in MATLAB. Python was compared with MATLAB on the 4,700 folds of the main benchmark, once for each version and for both settings of the mode count. Partition, mode count and fallback status were equal in all 18,800 fits. Accuracy was equal in 4,696 and 4,697 folds with the automatic mode count (versions 1.0 and 1.1) and in 4,698 folds with two modes (both versions); the other folds differ by one trial close to the decision limit.
 
@@ -24,7 +24,7 @@
 
 **Repository.** The project website has its own repository (`tsgcewd`). The browser version of the method is in the folder `js`.
 
-**Website.** The live replay (118 people) and the Trust Check (159 recordings) were tested again with version 1.1. Several sentences were corrected, and the video was recorded again.
+**Website.** The recorded-data causal replay (109 PhysioNet and 9 BCI Competition IV 2a participants) and the Trust Check (159 recordings) were tested again with version 1.1. Several sentences were corrected, and the video was recorded again.
 
 ## Version 1.0 (26 December 2026)
 

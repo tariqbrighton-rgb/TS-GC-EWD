@@ -4,12 +4,16 @@
 
 ```
 python -m venv .venv
-.venv\Scripts\activate            # Windows;  source .venv/bin/activate on Linux or macOS
+.venv\Scripts\activate
 pip install -r requirements.txt
 python examples/demo.py
 ```
 
-To import the package from your own scripts, add the folder `python` to the Python path.
+On Linux and macOS use `source .venv/bin/activate`. Use `python -m pip` to install into the active environment. Add the checkout’s `python` directory to `PYTHONPATH` to import `tsgcewd` from your own scripts.
+
+## JavaScript
+
+The [browser API](../js/README.md) is shipped in `js/algorithm.js`. Add it to a page with a script tag and use the global `TSGCEWD` object. The causal replay pipeline is in `js/realtime.js`. Run `python tests/test_languages.py --browser` from the root with Edge, Chrome or Chromium installed to compare Python and browser outputs to the MATLAB reference fixtures.
 
 ## MATLAB (experiments)
 

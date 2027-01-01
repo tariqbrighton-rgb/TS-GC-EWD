@@ -6,7 +6,7 @@
 
 Code and results for the article *Trial-Stable Graph-Coherence Empirical Wavelet Decomposition for Motor-Imagery EEG: Structural Recovery and Preservation of Sensorimotor Beta Lateralisation* (manuscript under review). The first version of the article is available as a [preprint](https://doi.org/10.5281/zenodo.24555865).
 
-**Project website:** https://tariqbrighton-rgb.github.io/tsgcewd/
+**Explore:** [Project website](https://tariqbrighton-rgb.github.io/tsgcewd/) · [Engineering applications](https://tariqbrighton-rgb.github.io/tsgcewd/applications.html) · [Result provenance](docs/08_result_provenance.md)
 
 TS-GC-EWD splits multichannel EEG into a small number of frequency modes. It learns the number of modes and their boundaries from the training trials, without class labels, and then applies the same filters to every channel and every new trial. Because the partition is explicit, one can check what it recovers, which mode a decoder uses, and whether a measured brain response is still present in a mode.
 
@@ -18,12 +18,12 @@ TS-GC-EWD splits multichannel EEG into a small number of frequency modes. It lea
 
 | Question | Answer |
 |---|---|
-| Does it recover known sources? | Correct number of modes in 73 of 80 simulated runs (91.25%) scored on held-out trials, with a mean source correlation of 0.964 (a missed source counts as zero). In the original evaluation, scored on a learning trial, 78 of 80 (97.50%). The count depends on the scaling of the candidate peaks; with the scaling of version 1.1 it is 65.0% |
-| Is it better than other decompositions? | About 6 percentage points more accurate than MVMD in 94 participants; no reliable difference from MEMD, at about 1/99 of the recorded computing work |
+| Does it recover known sources? | Correct number of modes in 73 of 80 simulated runs (91.25%) scored on held-out trials, with a mean source correlation of 0.964 (a missed source counts as zero). In the original evaluation, scored on a learning trial, 78 of 80 (97.50%). A paired sensitivity experiment applying relative-to-best scaling to the synthetic learner yielded 52/80 (65.0%). [See the protocols](docs/08_result_provenance.md). |
+| Is it better than other decompositions? | 62.2% balanced accuracy versus 56.2% for matched MVMD in 94 participants (difference +6.0 percentage points, 95% CI 4.4 to 7.6). The difference from MEMD was not significant after adjustment. [Timing protocols](docs/08_result_provenance.md#timing-and-numerical-precision) |
 | Does it decode better than simple methods? | **No.** CSP is 1.5 points and a power-quantile boundary 1.1 points more accurate than the two-mode version |
 | Does it keep the physiology? | Yes, the measured beta lateralisation is preserved, but simple boundaries that keep the beta band intact do this as well |
-| Is it better than neural networks? | Not in accuracy. EEGNet was 0.6 and ShallowConvNet 1.7 points more accurate on average in 94 participants, not significant after Holm adjustment. TS-GC-EWD learned from one person more than 150 times faster on one processor core |
-| Does it work on a live stream? | In replayed recordings of 109 people, 62.7% live and 61.2% with look ahead (version 1.1; difference 1.5 points, 95% CI -1.2 to 4.2). Not tested with a headset, users or patients |
+| Is it better than neural networks? | Not in accuracy. EEGNet and ShallowConvNet reached 0.6 and 1.7 percentage points higher mean balanced accuracy in 94 participants. Neither comparison was significant after Holm adjustment. In a separate four-person single-core timing study, TS-GC-EWD training took 0.019–0.138 s and the networks took 10–32 s |
+| How does the causal decoder perform in replay? | In PhysioNet recordings from 109 people, 62.7% balanced accuracy in causal replay and 61.2% with look-ahead (version 1.1; difference 1.5 points, 95% CI -1.2 to 4.2). Not tested with a headset, users or patients |
 | What did it reveal? | A 24-Hz artefact in a public dataset, created by resampling before the constant offset was removed |
 
 All participants are shown in the figures, and the values behind each figure are in [`results/figure_data`](results/figure_data).
@@ -35,7 +35,7 @@ No EEG download is needed for the examples; they use simulated signals.
 **Python** (3.9 or later)
 
 ```
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 python examples/demo.py
 ```
 
@@ -46,6 +46,8 @@ run('examples/demo.m')
 ```
 
 Both print the learned modes and boundaries, and both decode 60 unseen trials. The boundaries agree between the two languages.
+
+To import the library from your own scripts, add this checkout’s `python/` directory to `PYTHONPATH`. Use the same channel order, sample rate and preprocessing at fit and inference time. `X_train` and `X_test` have shape `(trials, channels, samples)` and `y_train` contains one binary label per training trial. The transform returns the filtered mode arrays and the classifier returns one label per test trial.
 
 In your own Python code:
 
@@ -58,9 +60,20 @@ clf = ModeCSPClassifier().fit(m.transform(X_train), y_train)
 y_hat = clf.predict(m.transform(X_test))
 ```
 
+## Test and verify
+
+Run these from the repository root with the Python dependencies installed.
+
+```text
+python tests/test_languages.py
+python tests/test_languages.py --browser
+```
+
+The first command checks Python against stored MATLAB fixtures. The second also runs JavaScript against the same fixtures and requires Chrome, Chromium or Edge. The fixtures exercise both scaling rules, edge cases and decoder predictions. To run MATLAB input validation, execute `run('tests/test_input_checks.m')` in MATLAB. See [installation](docs/02_installation.md) for toolboxes and the browser API.
+
 ## Two versions
 
-The article was calculated with version 1.0 of the learner. This repository contains version 1.1, which scales the candidate peaks differently. On EEG the two give almost the same results. The two versions can choose different boundaries, so compare results only between runs of the same version. Use `TSGCEWD(fs, scaling="minmax")` in Python to obtain version 1.0. In MATLAB, `cfg.candidateScaling = 'minmax'` selects version 1.0; it is set in the settings of the article (`EXPERIMENT_B_CONFIG.m`). Details: [change log](CHANGELOG.md).
+The article was calculated with version 1.0 of the learner. This repository contains version 1.1, which scales the candidate peaks differently. In the 94-person EEG benchmark, mean balanced accuracy changes by −0.02 and −0.01 percentage points for the automatic and two-mode settings, respectively. Individual partitions can differ. The two versions can choose different boundaries, so compare results only between runs of the same version. Use `TSGCEWD(fs, scaling="minmax")` in Python to obtain version 1.0. In MATLAB, `cfg.candidateScaling = 'minmax'` selects version 1.0; it is set in the settings of the article (`EXPERIMENT_B_CONFIG.m`). Details: [change log](CHANGELOG.md).
 
 ## Step by step
 
@@ -69,7 +82,9 @@ The article was calculated with version 1.0 of the learner. This repository cont
 3. [Where to get the four public datasets](docs/03_data.md)
 4. [How to reproduce each experiment and figure](docs/04_reproduce.md)
 5. [Results in figures](docs/05_results.md)
-6. [The 24-Hz resampling artefact, and how to avoid it](docs/06_resampling_artefact.md)
+6. [The 24 Hz resampling artefact](docs/06_resampling_artefact.md)
+7. [Computing and numerical precision](docs/07_compute_and_precision.md)
+8. [Result provenance and protocol distinctions](docs/08_result_provenance.md)
 
 ## What is in the repository
 
